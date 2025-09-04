@@ -8,7 +8,7 @@ on:
 jobs:
   do-no-edit:
     name: Do Not Edit Generated Files
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     if: github.event.pull_request.head.ref != 'super-rentals-tutorial'
 
     steps:
